@@ -8,9 +8,9 @@ body:
   hash: sha256:852f28fa20380195d6e0b678e331b7103e9184cc8fdc8ec2b653bd3aab11982b
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第十二之上論本第四十八, id: KR6n0007_T_012a-juan-start, juan_n: 012a, jhead: 瑜伽論記卷第十二之上論本第四十八}
-  - {type: 其他, offset: 18870, content: 3 究竟瑜伽處, id: KR6n0007_T_012a-mulu-1, level: '3'}
-  - {type: 品, offset: 18878, content: 生品(一二上), id: KR6n0007_T_012a-mulu-2, level: '4'}
-  - {type: 品, offset: 19430, content: 攝受品(一二上), id: KR6n0007_T_012a-mulu-3, level: '4'}
+  - {type: 'cbeta:mulu', offset: 18870, content: 3 究竟瑜伽處, id: KR6n0007_T_012a-mulu-1, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18878, content: 生品(一二上), id: KR6n0007_T_012a-mulu-2, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 19430, content: 攝受品(一二上), id: KR6n0007_T_012a-mulu-3, level: '4', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 20320, content: 瑜伽論記卷第十二之上終, id: KR6n0007_T_012a-juan-end, juan_n: 012a, jhead: 瑜伽論記卷第十二之上終}
 metadata:
   title: 瑜伽論記
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:2ede38d2dc3cd75e1813a56465b3dfc62625e28055fcc35701f514445cff614c
+hash: sha256:42d4cc9df1fa45b9b97d398785d3bdfe28705e4b8d8dc9ecc82c5ce3693522a0

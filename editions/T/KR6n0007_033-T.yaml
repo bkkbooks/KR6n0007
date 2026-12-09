@@ -8,7 +8,7 @@ body:
   hash: sha256:8dff644d40aa3ac876c591894ebef1ac23c3a8092d6cc0cc2ae2002d32ef095f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第十六之下論本五十八, id: KR6n0007_T_016b-juan-start, juan_n: 016b, jhead: 瑜伽論記卷第十六之下論本五十八}
-  - {type: 其他, offset: 5, content: 2 有尋有伺等三地(一六下-一七上), id: KR6n0007_T_016b-mulu-1, level: '2'}
+  - {type: 'cbeta:mulu', offset: 5, content: 2 有尋有伺等三地(一六下-一七上), id: KR6n0007_T_016b-mulu-1, level: '2', mulu_type: 其他}
   - {type: 'cbeta:mulu', offset: 5, content: '1', id: KR6n0007_T_016b-mulu-2, level: '3'}
   - {type: 'cbeta:juan-end', offset: 12186, content: 瑜伽論記卷第十六之下終, id: KR6n0007_T_016b-juan-end, juan_n: 016b, jhead: 瑜伽論記卷第十六之下終}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:95a0dbcd0e6653fe5ca5b20d3e1ad71c0d3283f0e1d2491615099e0e2e1c3d33
+hash: sha256:357054600919cfee93e682aa46101bb17c6c622996dafb82eb5e38a345a49ad6

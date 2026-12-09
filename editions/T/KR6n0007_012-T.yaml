@@ -8,12 +8,12 @@ body:
   hash: sha256:b08053677a09361596fff0a93d5df3fe4677d7c14d1dfbe75b582871bf7edda1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第六之上論本第二十至二十四, id: KR6n0007_T_006a-juan-start, juan_n: 006a, jhead: 瑜伽論記卷第六之上論本第二十至二十四}
-  - {type: 其他, offset: 11, content: 12 修所成地(六上), id: KR6n0007_T_006a-mulu-1, level: '2'}
-  - {type: 其他, offset: 6305, content: 13 聲聞地, id: KR6n0007_T_006a-mulu-2, level: '2'}
-  - {type: 其他, offset: 6403, content: 1 瑜伽處, id: KR6n0007_T_006a-mulu-3, level: '3'}
-  - {type: 其他, offset: 6483, content: 種姓地(六上), id: KR6n0007_T_006a-mulu-4, level: '4'}
-  - {type: 其他, offset: 9636, content: 趣入地(六上), id: KR6n0007_T_006a-mulu-5, level: '4'}
-  - {type: 其他, offset: 10610, content: 出離地(六上-六下), id: KR6n0007_T_006a-mulu-6, level: '4'}
+  - {type: 'cbeta:mulu', offset: 11, content: 12 修所成地(六上), id: KR6n0007_T_006a-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6305, content: 13 聲聞地, id: KR6n0007_T_006a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6403, content: 1 瑜伽處, id: KR6n0007_T_006a-mulu-3, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6483, content: 種姓地(六上), id: KR6n0007_T_006a-mulu-4, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9636, content: 趣入地(六上), id: KR6n0007_T_006a-mulu-5, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10610, content: 出離地(六上-六下), id: KR6n0007_T_006a-mulu-6, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 17309, content: 瑜伽論記卷第六之上, id: KR6n0007_T_006a-juan-end, juan_n: 006a, jhead: 瑜伽論記卷第六之上}
 metadata:
   title: 瑜伽論記
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:128c372fabc219055d3088664ab1430f88c7198574dbdff96083d14f307d3868
+hash: sha256:9827020851d9d1222ac2e73b061182df1c93de7bab90fe306d49810c5863a838

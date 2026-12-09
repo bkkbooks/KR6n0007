@@ -8,9 +8,9 @@ body:
   hash: sha256:79b4e9542dfb7c284ba02b6264380ac35e3fad356651f06ebb73baa23925043c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第五之上論本第十三至第十五, id: KR6n0007_T_005a-juan-start, juan_n: 005a, jhead: 瑜伽論記卷第五之上論本第十三至第十五}
-  - {type: 其他, offset: 2928, content: 7 非三摩呬多地(五上), id: KR6n0007_T_005a-mulu-1, level: '2'}
-  - {type: 其他, offset: 3433, content: 8-9 有心無心二地(五上), id: KR6n0007_T_005a-mulu-2, level: '2'}
-  - {type: 其他, offset: 4546, content: 10 聞所成地(五上), id: KR6n0007_T_005a-mulu-3, level: '2'}
+  - {type: 'cbeta:mulu', offset: 2928, content: 7 非三摩呬多地(五上), id: KR6n0007_T_005a-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3433, content: 8-9 有心無心二地(五上), id: KR6n0007_T_005a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4546, content: 10 聞所成地(五上), id: KR6n0007_T_005a-mulu-3, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 21498, content: 瑜伽論記卷第五之上終, id: KR6n0007_T_005a-juan-end, juan_n: 005a, jhead: 瑜伽論記卷第五之上終}
 metadata:
   title: 瑜伽論記
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:b1c765fe82c396901f08dda9d48c0bdeb2f954881cf3362ede15ac4478b3ef9b
+hash: sha256:d1147a28cfd1dd6f708834b5f79f0421873b2768ae40a035f20e126910bfce2e

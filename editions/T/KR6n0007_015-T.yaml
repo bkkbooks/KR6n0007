@@ -8,7 +8,7 @@ body:
   hash: sha256:090583d1910430cf9444fdab81b0057567e72be6e9d74425e1bc7431dbc7d402
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第七之下論本第二十九至三十二, id: KR6n0007_T_007b-juan-start, juan_n: 007b, jhead: 瑜伽論記卷第七之下論本第二十九至三十二}
-  - {type: 其他, offset: 7742, content: 3 瑜伽處(七下), id: KR6n0007_T_007b-mulu-1, level: '3'}
+  - {type: 'cbeta:mulu', offset: 7742, content: 3 瑜伽處(七下), id: KR6n0007_T_007b-mulu-1, level: '3', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 18846, content: 瑜伽論記卷第七之下終, id: KR6n0007_T_007b-juan-end, juan_n: 007b, jhead: 瑜伽論記卷第七之下終}
 metadata:
   title: 瑜伽論記
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:401c96fdfc5edbacbe80cffc825ffeb79e37ad4655a93ea4d6bc9ac0e7b7b267
+hash: sha256:1a6c0e8f382d9cdc10d81d5ba6cdc1f2dcf5fe75ed04b1a015670bbe01ce76bd

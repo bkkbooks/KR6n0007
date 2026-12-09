@@ -8,7 +8,7 @@ body:
   hash: sha256:34ff493cbcba87906cfc10db2402e9d86c74e20ed06a15b785070bf597f2a93e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第四之上論本第十一至第十二卷, id: KR6n0007_T_004a-juan-start, juan_n: 004a, jhead: 瑜伽論記卷第四之上論本第十一至第十二卷}
-  - {type: 其他, offset: 10, content: 6 三摩呬多地(四上-五上), id: KR6n0007_T_004a-mulu-1, level: '2'}
+  - {type: 'cbeta:mulu', offset: 10, content: 6 三摩呬多地(四上-五上), id: KR6n0007_T_004a-mulu-1, level: '2', mulu_type: 其他}
   - {type: 'cbeta:mulu', offset: 10, content: '1', id: KR6n0007_T_004a-mulu-2, level: '3'}
   - {type: 'cbeta:juan-end', offset: 13931, content: 瑜伽論記卷第四之上終, id: KR6n0007_T_004a-juan-end, juan_n: 004a, jhead: 瑜伽論記卷第四之上終}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:25ac0f76c5fd771aab5c26382cb5a3b43b2b37a84b87b3c2cede015dfcbb64a2
+hash: sha256:cb6e9dd8b0ef1451c9c5011336bcd3c3ffe11b886a3e2ef0e3b5e76a20b4259a

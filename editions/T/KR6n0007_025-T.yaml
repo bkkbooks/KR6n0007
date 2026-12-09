@@ -8,13 +8,13 @@ body:
   hash: sha256:5ee7ef36b0a589cc0e1ac77a2fcad0fd579e78acee0f63588adee45c8e7fcb88
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第十二之下論本第四十九至五十卷, id: KR6n0007_T_012b-juan-start, juan_n: 012b, jhead: 瑜伽論記卷第十二之下論本第四十九至五十卷}
-  - {type: 品, offset: 5, content: 地品(一二下), id: KR6n0007_T_012b-mulu-1, level: '4'}
-  - {type: 品, offset: 496, content: 行品(一二下), id: KR6n0007_T_012b-mulu-2, level: '4'}
-  - {type: 品, offset: 1210, content: 建立品(一二下), id: KR6n0007_T_012b-mulu-3, level: '4'}
-  - {type: 其他, offset: 9552, content: 4 次第瑜伽處, id: KR6n0007_T_012b-mulu-4, level: '3'}
-  - {type: 品, offset: 9676, content: 發正等菩提心品, id: KR6n0007_T_012b-mulu-5, level: '4'}
-  - {type: 其他, offset: 11794, content: 16 有餘依地(一二下), id: KR6n0007_T_012b-mulu-6, level: '2'}
-  - {type: 其他, offset: 12751, content: 17 無餘依地(一二下), id: KR6n0007_T_012b-mulu-7, level: '2'}
+  - {type: 'cbeta:mulu', offset: 5, content: 地品(一二下), id: KR6n0007_T_012b-mulu-1, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 496, content: 行品(一二下), id: KR6n0007_T_012b-mulu-2, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 1210, content: 建立品(一二下), id: KR6n0007_T_012b-mulu-3, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 9552, content: 4 次第瑜伽處, id: KR6n0007_T_012b-mulu-4, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9676, content: 發正等菩提心品, id: KR6n0007_T_012b-mulu-5, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 11794, content: 16 有餘依地(一二下), id: KR6n0007_T_012b-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12751, content: 17 無餘依地(一二下), id: KR6n0007_T_012b-mulu-7, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13515, content: 瑜伽論記卷第十二之下終, id: KR6n0007_T_012b-juan-end, juan_n: 012b, jhead: 瑜伽論記卷第十二之下終}
 metadata:
   title: 瑜伽論記
@@ -24,4 +24,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:66a9479c055815edcc5198ab85e968dfd5d528b456700987f0bf60643e4829de
+hash: sha256:4cd577cac8ca8cb618ac094dfd195f8cab18e2b3858288941cf3a2c98c18ddef

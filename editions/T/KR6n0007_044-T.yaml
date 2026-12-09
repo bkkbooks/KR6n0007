@@ -8,10 +8,10 @@ body:
   hash: sha256:71a6d863475fb94483183f5ca7bb60af24198379e0b8c06e6a715385ed37ecf2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第二十二之上論本第八十二至八十五, id: KR6n0007_T_022a-juan-start, juan_n: 022a, jhead: 瑜伽論記卷第二十二之上論本第八十二至八十五}
-  - {type: 分, offset: 6308, content: 4 攝異門分, id: KR6n0007_T_022a-mulu-1, level: '1'}
-  - {type: 其他, offset: 6308, content: 1 攝異門分(二二上), id: KR6n0007_T_022a-mulu-2, level: '2'}
-  - {type: 分, offset: 14386, content: 5 攝事分, id: KR6n0007_T_022a-mulu-3, level: '1'}
-  - {type: 其他, offset: 14386, content: 1 契經事行擇攝(二二上-二三上), id: KR6n0007_T_022a-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 6308, content: 4 攝異門分, id: KR6n0007_T_022a-mulu-1, level: '1', mulu_type: 分}
+  - {type: 'cbeta:mulu', offset: 6308, content: 1 攝異門分(二二上), id: KR6n0007_T_022a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14386, content: 5 攝事分, id: KR6n0007_T_022a-mulu-3, level: '1', mulu_type: 分}
+  - {type: 'cbeta:mulu', offset: 14386, content: 1 契經事行擇攝(二二上-二三上), id: KR6n0007_T_022a-mulu-4, level: '2', mulu_type: 其他}
   - {type: 'cbeta:mulu', offset: 14386, content: '1', id: KR6n0007_T_022a-mulu-5, level: '3'}
   - {type: 'cbeta:juan-end', offset: 19895, content: 瑜伽論記卷第二十二之上終, id: KR6n0007_T_022a-juan-end, juan_n: 022a, jhead: 瑜伽論記卷第二十二之上終}
 metadata:
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:39b4108004f2422ea1dd5efa784bfafe602b85c010073810646e51fa992db789
+hash: sha256:cb063d203071f35ef10eb21bf7144f78bee77641747e29ab4fe6a28bb19f7f34

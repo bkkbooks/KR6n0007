@@ -8,7 +8,7 @@ body:
   hash: sha256:516afdee49c23c511a131e3d355c21573d1719e7e30b9c9a64051850e44c605b
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第二十三之上論本八十八至第九十, id: KR6n0007_T_023a-juan-start, juan_n: 023a, jhead: 瑜伽論記卷第二十三之上論本八十八至第九十}
-  - {type: 其他, offset: 6764, content: 2 契經事處擇攝(二三上-二三下), id: KR6n0007_T_023a-mulu-1, level: '2'}
+  - {type: 'cbeta:mulu', offset: 6764, content: 2 契經事處擇攝(二三上-二三下), id: KR6n0007_T_023a-mulu-1, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16931, content: 瑜伽論記卷第二十三之上終, id: KR6n0007_T_023a-juan-end, juan_n: 023a, jhead: 瑜伽論記卷第二十三之上終}
 metadata:
   title: 瑜伽論記
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:891a919e80fe81f6a3d1f891e5d38ee0bb8946c69a5fb282bddf87dddb66560f
+hash: sha256:bd89515093d373bd9f193b855455a97f8d5bacdcd8da843022b43f0a9370d0dd

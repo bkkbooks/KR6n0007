@@ -8,8 +8,8 @@ body:
   hash: sha256:851882761c5af03ba1636fa2ef376a8fc0f78fad026658189799192d17afaf6f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第十一之上論本第四十四至四十五, id: KR6n0007_T_011a-juan-start, juan_n: 011a, jhead: 瑜伽論記卷第十一之上論本第四十四至四十五}
-  - {type: 品, offset: 5, content: 供養親品(一一上), id: KR6n0007_T_011a-mulu-1, level: '4'}
-  - {type: 品, offset: 5242, content: 菩提分品(一一上-一一下), id: KR6n0007_T_011a-mulu-2, level: '4'}
+  - {type: 'cbeta:mulu', offset: 5, content: 供養親品(一一上), id: KR6n0007_T_011a-mulu-1, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 5242, content: 菩提分品(一一上-一一下), id: KR6n0007_T_011a-mulu-2, level: '4', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 13392, content: 瑜伽論記卷第十一之上終, id: KR6n0007_T_011a-juan-end, juan_n: 011a, jhead: 瑜伽論記卷第十一之上終}
 metadata:
   title: 瑜伽論記
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:1ec5eaf4d049c4b86285fd2552064136ef4085114e0e5a3726994d37304500bf
+hash: sha256:52fa5101b1c8a2a7be115501f56f0eb614b32f2b84986eeabe265574de070d30

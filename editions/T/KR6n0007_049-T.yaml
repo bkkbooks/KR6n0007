@@ -8,9 +8,9 @@ body:
   hash: sha256:f8e057f14dff7fb2fbc45120f671351f7e5a0c3505b0657e42e5f74abd8fc9c6
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第二十四之下論本第九十七至一百, id: KR6n0007_T_024b-juan-start, juan_n: 024b, jhead: 瑜伽論記卷第二十四之下論本第九十七至一百}
-  - {type: 其他, offset: 5, content: 4 契經事菩提分法擇攝(二四下), id: KR6n0007_T_024b-mulu-1, level: '2'}
-  - {type: 其他, offset: 8503, content: 5 調伏事擇攝(二四下), id: KR6n0007_T_024b-mulu-2, level: '2'}
-  - {type: 其他, offset: 12374, content: 6 本母事序辯攝(二四下), id: KR6n0007_T_024b-mulu-3, level: '2'}
+  - {type: 'cbeta:mulu', offset: 5, content: 4 契經事菩提分法擇攝(二四下), id: KR6n0007_T_024b-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8503, content: 5 調伏事擇攝(二四下), id: KR6n0007_T_024b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12374, content: 6 本母事序辯攝(二四下), id: KR6n0007_T_024b-mulu-3, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 14553, content: 瑜伽論記卷第二十四之下終, id: KR6n0007_T_024b-juan-end, juan_n: 024b, jhead: 瑜伽論記卷第二十四之下終}
 metadata:
   title: 瑜伽論記
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:938750f480252cb3b8ac4faa830e03ced329999e0788fc75f0e99a43c937dfde
+hash: sha256:b2d76481ad4c8c786ed452c841094d76cb463f5564387d2c8b668ecd79b997a8

@@ -8,7 +8,7 @@ body:
   hash: sha256:655fb0f0f2f2b0d5a90a941bfd5591a3126354f96f628d7afc6677e6c376d73e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第十九之上論本第七十至七十二, id: KR6n0007_T_019a-juan-start, juan_n: 019a, jhead: 瑜伽論記卷第十九之上論本第七十至七十二}
-  - {type: 其他, offset: 11217, content: 11 菩薩地(一九上-二一下), id: KR6n0007_T_019a-mulu-1, level: '2'}
+  - {type: 'cbeta:mulu', offset: 11217, content: 11 菩薩地(一九上-二一下), id: KR6n0007_T_019a-mulu-1, level: '2', mulu_type: 其他}
   - {type: 'cbeta:mulu', offset: 11217, content: '1', id: KR6n0007_T_019a-mulu-2, level: '3'}
   - {type: 'cbeta:juan-end', offset: 25729, content: 瑜伽論記卷第十九之上終, id: KR6n0007_T_019a-juan-end, juan_n: 019a, jhead: 瑜伽論記卷第十九之上終}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:1c3766a15751749b96b04a571b88d0d2b012b3fb1ca50ff800d7669bc55878a2
+hash: sha256:b2dfbc4f7835dab7c87df60146071318466f71f7cd9b4f0ad50fd0e674b488ba

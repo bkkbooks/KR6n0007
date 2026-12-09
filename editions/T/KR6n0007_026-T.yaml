@@ -8,8 +8,8 @@ body:
   hash: sha256:202ca3811ffdc200db5d6b027d348cbc6c6c81fd82ebf1ba61e46aadbc0c5409
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第十三之上論本第五十一, id: KR6n0007_T_013a-juan-start, juan_n: 013a, jhead: 瑜伽論記卷第十三之上論本第五十一}
-  - {type: 分, offset: 5, content: 2 攝決擇分, id: KR6n0007_T_013a-mulu-1, level: '1'}
-  - {type: 其他, offset: 5, content: 1 五識身相應地意地(一三上-一六上), id: KR6n0007_T_013a-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 5, content: 2 攝決擇分, id: KR6n0007_T_013a-mulu-1, level: '1', mulu_type: 分}
+  - {type: 'cbeta:mulu', offset: 5, content: 1 五識身相應地意地(一三上-一六上), id: KR6n0007_T_013a-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:mulu', offset: 5, content: '1', id: KR6n0007_T_013a-mulu-3, level: '3'}
   - {type: 'cbeta:juan-end', offset: 26611, content: 瑜伽論記卷第十三之上終, id: KR6n0007_T_013a-juan-end, juan_n: 013a, jhead: 瑜伽論記卷第十三之上終}
 metadata:
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:a0ad67875d00b0fa1d889829dff2039fabc9eabc0003f5d5b4e5711b9af6bfeb
+hash: sha256:29ea6509c5b7b340d5c80d1314ea5690078724b51b0a2f8e4ec9a7da366e1eba

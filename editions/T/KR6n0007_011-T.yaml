@@ -8,7 +8,7 @@ body:
   hash: sha256:3c97f397f7788f02fbda7efb02cb40420500c3229e779661120287588dd4fdc3
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第五之下論本第十六至第十九, id: KR6n0007_T_005b-juan-start, juan_n: 005b, jhead: 瑜伽論記卷第五之下論本第十六至第十九}
-  - {type: 其他, offset: 11, content: 11 思所成地(五下), id: KR6n0007_T_005b-mulu-1, level: '2'}
+  - {type: 'cbeta:mulu', offset: 11, content: 11 思所成地(五下), id: KR6n0007_T_005b-mulu-1, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16474, content: 瑜伽論記卷第五之下終, id: KR6n0007_T_005b-juan-end, juan_n: 005b, jhead: 瑜伽論記卷第五之下終}
 metadata:
   title: 瑜伽論記
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:25a4251b79729a6f56295522236e9fb60b42ae7ec6149f58ef98245d201e78a4
+hash: sha256:b24d47048ee1a29e5a72fb51d138440d53e034c8297f49b87ba409808f80e2a8

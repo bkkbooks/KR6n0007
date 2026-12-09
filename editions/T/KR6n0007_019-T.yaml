@@ -8,8 +8,8 @@ body:
   hash: sha256:a2be4dd1a979aefc0cfdff85729bd3b29837696f9fe7b7fad08ae9f127ad1f0d
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽師地論卷第九之下, id: KR6n0007_T_009b-juan-start, juan_n: 009b, jhead: 瑜伽師地論卷第九之下}
-  - {type: 品, offset: 12, content: 威力品(九下), id: KR6n0007_T_009b-mulu-1, level: '4'}
-  - {type: 品, offset: 6905, content: 成熟品(九下), id: KR6n0007_T_009b-mulu-2, level: '4'}
+  - {type: 'cbeta:mulu', offset: 12, content: 威力品(九下), id: KR6n0007_T_009b-mulu-1, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 6905, content: 成熟品(九下), id: KR6n0007_T_009b-mulu-2, level: '4', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 10314, content: 瑜伽論記卷第九之下終, id: KR6n0007_T_009b-juan-end, juan_n: 009b, jhead: 瑜伽論記卷第九之下終}
 metadata:
   title: 瑜伽論記
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:1783937c48a45009d1c0f669011d2c6ed83442c91a75f82db0a5794a2c0ec3ad
+hash: sha256:577eb75a543aa3aac36cc9ea72b144388d609298a1755ee3aedd9326f009a71d

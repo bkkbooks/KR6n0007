@@ -8,8 +8,8 @@ body:
   hash: sha256:478243d9722e0d1863c650f5f877bc9c7f091a7f5f7fa4e48c2746e432a4f2aa
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第八之上論本第三十三至三十四, id: KR6n0007_T_008a-juan-start, juan_n: 008a, jhead: 瑜伽論記卷第八之上論本第三十三至三十四}
-  - {type: 其他, offset: 5, content: 4 瑜伽處(八上), id: KR6n0007_T_008a-mulu-1, level: '3'}
-  - {type: 其他, offset: 19074, content: 14 獨覺地(八上), id: KR6n0007_T_008a-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 5, content: 4 瑜伽處(八上), id: KR6n0007_T_008a-mulu-1, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 19074, content: 14 獨覺地(八上), id: KR6n0007_T_008a-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 20861, content: 瑜伽論記卷第八之上終, id: KR6n0007_T_008a-juan-end, juan_n: 008a, jhead: 瑜伽論記卷第八之上終}
 metadata:
   title: 瑜伽論記
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:e3d65899c9a169730eabf3d627b164a6cc7457511767025e9819155b9324bac0
+hash: sha256:50337feebf7c3cdabd14fae66c985621f7e02147da2af250c742d325b63f6021

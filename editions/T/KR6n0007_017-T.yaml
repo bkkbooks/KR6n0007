@@ -8,11 +8,11 @@ body:
   hash: sha256:477f212acf6a3f337989d0d46d2b95a8e0fcd5f97f02bf7e447b71223297c176
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第八之下論本第三十五卷, id: KR6n0007_T_008b-juan-start, juan_n: 008b, jhead: 瑜伽論記卷第八之下論本第三十五卷}
-  - {type: 其他, offset: 5, content: 15 菩薩地, id: KR6n0007_T_008b-mulu-1, level: '2'}
-  - {type: 其他, offset: 171, content: 1 持瑜伽處, id: KR6n0007_T_008b-mulu-2, level: '3'}
-  - {type: 品, offset: 279, content: 種姓品(八下), id: KR6n0007_T_008b-mulu-3, level: '4'}
-  - {type: 品, offset: 11885, content: 發心品(八下), id: KR6n0007_T_008b-mulu-4, level: '4'}
-  - {type: 品, offset: 15288, content: 自他利品(八下-九上), id: KR6n0007_T_008b-mulu-5, level: '4'}
+  - {type: 'cbeta:mulu', offset: 5, content: 15 菩薩地, id: KR6n0007_T_008b-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 171, content: 1 持瑜伽處, id: KR6n0007_T_008b-mulu-2, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 279, content: 種姓品(八下), id: KR6n0007_T_008b-mulu-3, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 11885, content: 發心品(八下), id: KR6n0007_T_008b-mulu-4, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 15288, content: 自他利品(八下-九上), id: KR6n0007_T_008b-mulu-5, level: '4', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 15288, content: '1', id: KR6n0007_T_008b-mulu-6, level: '5'}
   - {type: 'cbeta:juan-end', offset: 19484, content: 瑜伽論記卷第八下, id: KR6n0007_T_008b-juan-end, juan_n: 008b, jhead: 瑜伽論記卷第八下}
 metadata:
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:0b5c2e15d32ae370b005675d32fdba0f73d7bdcb404e248bf822a04016138367
+hash: sha256:be2990151fd6121bd4527f2d5ddbed2c3e3bcad47e5d2003528df0e20f67ef13

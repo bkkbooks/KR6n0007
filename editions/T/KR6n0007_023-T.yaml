@@ -8,12 +8,12 @@ body:
   hash: sha256:7701a4cde7875bf4a5736c757f7721e720676fe8b790d00dff2dda398bb65af9
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第十一之下論本四十六至四十七, id: KR6n0007_T_011b-juan-start, juan_n: 011b, jhead: 瑜伽論記卷第十一之下論本四十六至四十七}
-  - {type: 品, offset: 2937, content: 功德品(一一下), id: KR6n0007_T_011b-mulu-1, level: '4'}
-  - {type: 其他, offset: 5784, content: 2 隨法瑜伽處, id: KR6n0007_T_011b-mulu-2, level: '3'}
-  - {type: 品, offset: 5797, content: 菩薩相品(一一下), id: KR6n0007_T_011b-mulu-3, level: '4'}
-  - {type: 品, offset: 7070, content: 分品(一一下), id: KR6n0007_T_011b-mulu-4, level: '4'}
-  - {type: 品, offset: 7454, content: 增上意樂品(一一下), id: KR6n0007_T_011b-mulu-5, level: '4'}
-  - {type: 品, offset: 7959, content: 住品(一一下), id: KR6n0007_T_011b-mulu-6, level: '4'}
+  - {type: 'cbeta:mulu', offset: 2937, content: 功德品(一一下), id: KR6n0007_T_011b-mulu-1, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 5784, content: 2 隨法瑜伽處, id: KR6n0007_T_011b-mulu-2, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5797, content: 菩薩相品(一一下), id: KR6n0007_T_011b-mulu-3, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 7070, content: 分品(一一下), id: KR6n0007_T_011b-mulu-4, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 7454, content: 增上意樂品(一一下), id: KR6n0007_T_011b-mulu-5, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 7959, content: 住品(一一下), id: KR6n0007_T_011b-mulu-6, level: '4', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 13408, content: 瑜伽論記卷第十一之下終, id: KR6n0007_T_011b-juan-end, juan_n: 011b, jhead: 瑜伽論記卷第十一之下終}
 metadata:
   title: 瑜伽論記
@@ -23,4 +23,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:6d7ba211b1f0dac88cb8e02d0335bc0c5a64a4327934720c290b7b478a5e79e7
+hash: sha256:99fd16e9da67ee7d561f18047db626ac057cda40dee1524b13d4ce1e5cb76bb9

@@ -8,9 +8,9 @@ body:
   hash: sha256:3df00fe661013e9b6e1000fa6a9ca277de2e050f1c566fa8d5d6cd8dbd2a6fd2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第二十一之下論本八十至八十一, id: KR6n0007_T_021b-juan-start, juan_n: 021b, jhead: 瑜伽論記卷第二十一之下論本八十至八十一}
-  - {type: 其他, offset: 6756, content: 12 有餘依及無餘依二地(二一下), id: KR6n0007_T_021b-mulu-1, level: '2'}
-  - {type: 分, offset: 8704, content: 3 攝釋分, id: KR6n0007_T_021b-mulu-2, level: '1'}
-  - {type: 其他, offset: 8704, content: 1 攝釋分(二一下-二二上), id: KR6n0007_T_021b-mulu-3, level: '2'}
+  - {type: 'cbeta:mulu', offset: 6756, content: 12 有餘依及無餘依二地(二一下), id: KR6n0007_T_021b-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8704, content: 3 攝釋分, id: KR6n0007_T_021b-mulu-2, level: '1', mulu_type: 分}
+  - {type: 'cbeta:mulu', offset: 8704, content: 1 攝釋分(二一下-二二上), id: KR6n0007_T_021b-mulu-3, level: '2', mulu_type: 其他}
   - {type: 'cbeta:mulu', offset: 8704, content: '1', id: KR6n0007_T_021b-mulu-4, level: '3'}
   - {type: 'cbeta:juan-end', offset: 16525, content: 瑜伽論記卷第二十一之下終, id: KR6n0007_T_021b-juan-end, juan_n: 021b, jhead: 瑜伽論記卷第二十一之下終}
 metadata:
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:a0ca69d9f62ac1056b76bbde11111ed23a61f1866343fb6cc743909c632f2946
+hash: sha256:3100f19c9b2f2a93cef839836106789f6dc08d48bd53a2ab6c42aefa635c4041

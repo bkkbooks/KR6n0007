@@ -8,10 +8,10 @@ body:
   hash: sha256:c8ac6217c01503f327fdd2704e74a5be9202a9b0954f8285ca91682b1416d3e8
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第十之上論本第三十八至四十, id: KR6n0007_T_010a-juan-start, juan_n: 010a, jhead: 瑜伽論記卷第十之上論本第三十八至四十}
-  - {type: 品, offset: 5, content: 菩提品(一〇上), id: KR6n0007_T_010a-mulu-1, level: '4'}
-  - {type: 品, offset: 4086, content: 力種姓品(一〇上), id: KR6n0007_T_010a-mulu-2, level: '4'}
-  - {type: 品, offset: 10833, content: 施品(一〇上), id: KR6n0007_T_010a-mulu-3, level: '4'}
-  - {type: 品, offset: 14709, content: 戒品(一〇上-一〇下), id: KR6n0007_T_010a-mulu-4, level: '4'}
+  - {type: 'cbeta:mulu', offset: 5, content: 菩提品(一〇上), id: KR6n0007_T_010a-mulu-1, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 4086, content: 力種姓品(一〇上), id: KR6n0007_T_010a-mulu-2, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 10833, content: 施品(一〇上), id: KR6n0007_T_010a-mulu-3, level: '4', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 14709, content: 戒品(一〇上-一〇下), id: KR6n0007_T_010a-mulu-4, level: '4', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 22540, content: 瑜伽論記卷第十之上終, id: KR6n0007_T_010a-juan-end, juan_n: 010a, jhead: 瑜伽論記卷第十之上終}
 metadata:
   title: 瑜伽論記
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:0a33335d154792f519cdb5aea1d37b16bca8d5f5649fdc7fa2a3c9e1164aab07
+hash: sha256:58bae71e32f53083fdfd28635a19ac83f269ae4149e56fdac0d8855941fc9eb3

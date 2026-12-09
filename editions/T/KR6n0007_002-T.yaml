@@ -8,9 +8,9 @@ body:
   hash: sha256:ce13998cfeba5fdfa0ba6738064dfcf891016ab090370b1fa553b9ba80c47e76
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第一之上論本第一卷, id: KR6n0007_T_001a-juan-start, juan_n: 001a, jhead: 瑜伽論記卷第一之上論本第一卷}
-  - {type: 分, offset: 5, content: 1 本地分, id: KR6n0007_T_001a-mulu-1, level: '1'}
-  - {type: 其他, offset: 4001, content: 1 五識身相應地(一上), id: KR6n0007_T_001a-mulu-2, level: '2'}
-  - {type: 其他, offset: 10154, content: 2 意地(一上-一下), id: KR6n0007_T_001a-mulu-3, level: '2'}
+  - {type: 'cbeta:mulu', offset: 5, content: 1 本地分, id: KR6n0007_T_001a-mulu-1, level: '1', mulu_type: 分}
+  - {type: 'cbeta:mulu', offset: 4001, content: 1 五識身相應地(一上), id: KR6n0007_T_001a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10154, content: 2 意地(一上-一下), id: KR6n0007_T_001a-mulu-3, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 18920, content: 瑜伽論記卷第一之上, id: KR6n0007_T_001a-juan-end, juan_n: 001a, jhead: 瑜伽論記卷第一之上}
 metadata:
   title: 瑜伽論記
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:a3cedfd885d61c1c1f2dac573a3cc783093b784eafbce4585ffb304f3afb0ce7
+hash: sha256:54cfa4bec9c9e4eae05d345b7a919696adc399ef3e0caba94bd6951fa7d532f2

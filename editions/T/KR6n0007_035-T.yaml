@@ -8,10 +8,10 @@ body:
   hash: sha256:8a27522672cf6b07b34c5c26487011a13b1f335f23119f737179c9c600b6afed
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 瑜伽論記卷第十七之下論本第六十二六十三, id: KR6n0007_T_017b-juan-start, juan_n: 017b, jhead: 瑜伽論記卷第十七之下論本第六十二六十三}
-  - {type: 其他, offset: 5, content: 3 三摩呬多地(一七下), id: KR6n0007_T_017b-mulu-1, level: '2'}
-  - {type: 其他, offset: 17005, content: 4 三摩呬多地(一七下), id: KR6n0007_T_017b-mulu-2, level: '2'}
-  - {type: 其他, offset: 17277, content: 5 有心地(一七下), id: KR6n0007_T_017b-mulu-3, level: '2'}
-  - {type: 其他, offset: 19350, content: 6 無心地(一七下), id: KR6n0007_T_017b-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 5, content: 3 三摩呬多地(一七下), id: KR6n0007_T_017b-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 17005, content: 4 三摩呬多地(一七下), id: KR6n0007_T_017b-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 17277, content: 5 有心地(一七下), id: KR6n0007_T_017b-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 19350, content: 6 無心地(一七下), id: KR6n0007_T_017b-mulu-4, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 19485, content: 瑜伽論記卷第十七之下終, id: KR6n0007_T_017b-juan-end, juan_n: 017b, jhead: 瑜伽論記卷第十七之下終}
 metadata:
   title: 瑜伽論記
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T42/T42n1828.xml
     old_id: T42n1828
-hash: sha256:06ca3ba2a1763062fa449c19569c42f1b1da6f28d863e1ea5bd1a9ddb3266e3e
+hash: sha256:3ef73ea9d59c1c8e747f80467b46d521c734d2ded8803ad32694b0076495fcf0
